@@ -1,0 +1,1625 @@
+{
+ "meta": {
+  "project": "משחק ציר זמן בתנ\"ך — בראשית עד מלכים ב",
+  "version": 2,
+  "policy": "תוכן רב-שנתי לפי תוכנית הלימודים המלאה של החמ\"ד (כולל שורות אפורות), ללא תלות במיקוד שנתי",
+  "audience": "חטיבת ביניים + כיתה יא (חזרה לקראת בגרות הבקיאות)",
+  "sources": {
+   "bereshit": "מתווה בראשית תשפ\"ו (כיתה ז)",
+   "shemot": "מתווה שמות תשפ\"ו (כיתה ח)",
+   "vayikra": "מתווה ויקרא תשפ\"ו (כיתה ט)",
+   "bamidbar": "תכנון שנתי במדבר (יסודי, כיתה ה)",
+   "dvarim": "תכנון שנתי דברים תשפ\"ו (יסודי, כיתה ו) — מאומת 8.7.2026",
+   "yehoshua_shoftim": "מתווה יהושע-שופטים תשפ\"ו",
+   "shmuel": "מתווי שמואל א-ב תשפ\"ו",
+   "melachim": "תוכנית הבקיאות בספר מלכים (תשפ\"ה)"
+  },
+  "verification_notes": [
+   "בראשית לד (מעשה דינה): הופעתו במתווה אינה חד-משמעית בחילוץ הטקסט — לאמת מול ה-PDF.",
+   "מלכים: פרקי אלישע (מל\"ב ג-ח:טו) ומל\"א יג, כ, כב אינם בתוכנית תשפ\"ה — לאמת מול תוכנית השנה הנוכחית.",
+   "שמות: המשכן פוצל לשתי כרטיסיות (ציווי כה-לא, בנייה לה-מ) לפי סדר הופעה בספר, אף שבמתווה הוא יחידה אחת בסוף."
+  ]
+ },
+ "books": [
+  {
+   "id": "bereshit",
+   "name": "בראשית",
+   "order": 1,
+   "curriculum_source": "מתווה חט\"ב תשפ\"ו",
+   "units": [
+    {
+     "id": "bereshit-01",
+     "n": 1,
+     "title": "בריאת העולם והשבת",
+     "ref": "א-ב:ג",
+     "scope": "curriculum",
+     "img": "seven days of creation, sun moon stars, resting world"
+    },
+    {
+     "id": "bereshit-02",
+     "n": 2,
+     "title": "קין והבל",
+     "ref": "ד:א-טז",
+     "scope": "curriculum",
+     "img": "two brothers offering sacrifices in a field"
+    },
+    {
+     "id": "bereshit-03",
+     "n": 3,
+     "title": "נח, המבול וברית הקשת",
+     "ref": "ו:ה-ט",
+     "scope": "curriculum",
+     "img": "wooden ark on stormy waters, rainbow"
+    },
+    {
+     "id": "bereshit-04",
+     "n": 4,
+     "title": "מגדל בבל",
+     "ref": "יא:א-ט",
+     "scope": "curriculum",
+     "img": "tall unfinished tower, scattered builders"
+    },
+    {
+     "id": "bereshit-05",
+     "n": 5,
+     "title": "לך לך — העלייה לארץ",
+     "ref": "יב:א-ט",
+     "scope": "curriculum",
+     "img": "traveler with tents and camels on a journey"
+    },
+    {
+     "id": "bereshit-06",
+     "n": 6,
+     "title": "אברם ושרי במצרים",
+     "ref": "יב:י-כ",
+     "scope": "curriculum",
+     "img": "travelers arriving at egyptian palace gates"
+    },
+    {
+     "id": "bereshit-07",
+     "n": 7,
+     "title": "פרידת אברם ולוט",
+     "ref": "יג",
+     "scope": "curriculum",
+     "img": "two shepherds parting at a crossroads"
+    },
+    {
+     "id": "bereshit-08",
+     "n": 8,
+     "title": "מלחמת המלכים והצלת לוט",
+     "ref": "יד",
+     "scope": "curriculum",
+     "img": "night rescue raid, ancient kings and torches"
+    },
+    {
+     "id": "bereshit-09",
+     "n": 9,
+     "title": "ברית בין הבתרים",
+     "ref": "טו",
+     "scope": "curriculum",
+     "img": "starry night sky, smoking torch passing between pieces"
+    },
+    {
+     "id": "bereshit-10",
+     "n": 10,
+     "title": "הגר וישמעאל",
+     "ref": "טז",
+     "scope": "curriculum",
+     "img": "woman by a desert spring, angel appearing"
+    },
+    {
+     "id": "bereshit-11",
+     "n": 11,
+     "title": "ברית המילה ושינוי השמות",
+     "ref": "יז",
+     "scope": "curriculum",
+     "img": "elderly man in covenant scene under stars"
+    },
+    {
+     "id": "bereshit-12",
+     "n": 12,
+     "title": "הכנסת האורחים ובשורת יצחק",
+     "ref": "יח",
+     "scope": "curriculum",
+     "img": "three visitors at a tent, elderly couple"
+    },
+    {
+     "id": "bereshit-13",
+     "n": 13,
+     "title": "הפיכת סדום והצלת לוט",
+     "ref": "יט:א-כט",
+     "scope": "curriculum",
+     "img": "city under fire, family fleeing at dawn"
+    },
+    {
+     "id": "bereshit-14",
+     "n": 14,
+     "title": "הולדת יצחק",
+     "ref": "כא:א-ז",
+     "scope": "curriculum",
+     "img": "joyful elderly parents with a newborn"
+    },
+    {
+     "id": "bereshit-15",
+     "n": 15,
+     "title": "עקדת יצחק",
+     "ref": "כב",
+     "scope": "curriculum",
+     "img": "altar on a mountain, ram caught in thicket"
+    },
+    {
+     "id": "bereshit-16",
+     "n": 16,
+     "title": "מות שרה וקניית מערת המכפלה",
+     "ref": "כג",
+     "scope": "curriculum",
+     "img": "cave entrance in hills, silver coins being weighed"
+    },
+    {
+     "id": "bereshit-17",
+     "n": 17,
+     "title": "אליעזר ורבקה על הבאר",
+     "ref": "כד",
+     "scope": "curriculum",
+     "img": "young woman drawing water for camels at a well"
+    },
+    {
+     "id": "bereshit-18",
+     "n": 18,
+     "title": "מות אברהם, לידת התאומים ומכירת הבכורה",
+     "ref": "כה:ז-יא, יט-לד",
+     "scope": "curriculum",
+     "img": "twins, bowl of red lentil stew"
+    },
+    {
+     "id": "bereshit-19",
+     "n": 19,
+     "title": "יצחק בגרר — הבארות",
+     "ref": "כו",
+     "scope": "curriculum",
+     "img": "digging wells in dry land"
+    },
+    {
+     "id": "bereshit-20",
+     "n": 20,
+     "title": "לקיחת הברכות",
+     "ref": "כז-כח:ט",
+     "scope": "curriculum",
+     "img": "blind father blessing a disguised son"
+    },
+    {
+     "id": "bereshit-21",
+     "n": 21,
+     "title": "חלום הסולם",
+     "ref": "כח:י-כב",
+     "scope": "curriculum",
+     "img": "ladder to heaven with angels, sleeping man on stones"
+    },
+    {
+     "id": "bereshit-22",
+     "n": 22,
+     "title": "יעקב, רחל ולאה בחרן",
+     "ref": "כט:א-ל",
+     "scope": "curriculum",
+     "img": "shepherd rolling a stone off a well, flocks"
+    },
+    {
+     "id": "bereshit-23",
+     "n": 23,
+     "title": "לידת השבטים",
+     "ref": "כט:לא-ל",
+     "scope": "curriculum",
+     "img": "mothers with many children among tents"
+    },
+    {
+     "id": "bereshit-24",
+     "n": 24,
+     "title": "דורון, תפילה, מלחמה — מאבק הלילה",
+     "ref": "לב",
+     "scope": "curriculum",
+     "img": "wrestling figures at night by a river ford"
+    },
+    {
+     "id": "bereshit-25",
+     "n": 25,
+     "title": "המפגש עם עשו",
+     "ref": "לג",
+     "scope": "curriculum",
+     "img": "two brothers embracing between two camps"
+    },
+    {
+     "id": "bereshit-26",
+     "n": 26,
+     "title": "מעשה דינה בשכם",
+     "ref": "לד",
+     "scope": "curriculum",
+     "img": "walled ancient city gate"
+    },
+    {
+     "id": "bereshit-27",
+     "n": 27,
+     "title": "קיום הנדר בבית אל ומות רחל",
+     "ref": "לה:א-כא",
+     "scope": "curriculum",
+     "img": "stone pillar by the road, quiet roadside tomb"
+    },
+    {
+     "id": "bereshit-28",
+     "n": 28,
+     "title": "חלומות יוסף ומכירתו",
+     "ref": "לז",
+     "scope": "curriculum",
+     "img": "colorful striped coat, sheaves bowing"
+    },
+    {
+     "id": "bereshit-29",
+     "n": 29,
+     "title": "יהודה ותמר",
+     "ref": "לח",
+     "scope": "curriculum",
+     "img": "signet ring, staff and cord"
+    },
+    {
+     "id": "bereshit-30",
+     "n": 30,
+     "title": "יוסף בבית פוטיפר",
+     "ref": "לט",
+     "scope": "curriculum",
+     "img": "young steward managing an egyptian house"
+    },
+    {
+     "id": "bereshit-31",
+     "n": 31,
+     "title": "חלומות השרים בבית הסוהר",
+     "ref": "מ",
+     "scope": "curriculum",
+     "img": "prisoner interpreting dreams, grapes and bread baskets"
+    },
+    {
+     "id": "bereshit-32",
+     "n": 32,
+     "title": "חלומות פרעה ועליית יוסף",
+     "ref": "מא",
+     "scope": "curriculum",
+     "img": "seven fat and lean cows by the nile"
+    },
+    {
+     "id": "bereshit-33",
+     "n": 33,
+     "title": "הירידה הראשונה למצרים",
+     "ref": "מב",
+     "scope": "curriculum",
+     "img": "brothers bowing before a viceroy, grain sacks"
+    },
+    {
+     "id": "bereshit-34",
+     "n": 34,
+     "title": "הירידה השנייה עם בנימין",
+     "ref": "מג",
+     "scope": "curriculum",
+     "img": "brothers feasting at the viceroy's table"
+    },
+    {
+     "id": "bereshit-35",
+     "n": 35,
+     "title": "הגביע ונאום יהודה",
+     "ref": "מד",
+     "scope": "curriculum",
+     "img": "silver goblet found in a sack, pleading brother"
+    },
+    {
+     "id": "bereshit-36",
+     "n": 36,
+     "title": "יוסף מתוודע לאחיו",
+     "ref": "מה",
+     "scope": "curriculum",
+     "img": "royal viceroy embracing his brothers in tears"
+    },
+    {
+     "id": "bereshit-37",
+     "n": 37,
+     "title": "ירידת יעקב למצרים והמפגש",
+     "ref": "מו-מז",
+     "scope": "curriculum",
+     "img": "elderly father reuniting with his son, wagons"
+    },
+    {
+     "id": "bereshit-38",
+     "n": 38,
+     "title": "ברכות יעקב",
+     "ref": "מח-מט",
+     "scope": "curriculum",
+     "img": "patriarch blessing grandsons with crossed hands"
+    },
+    {
+     "id": "bereshit-39",
+     "n": 39,
+     "title": "פטירת יעקב ומות יוסף",
+     "ref": "נ",
+     "scope": "curriculum",
+     "img": "funeral procession returning to canaan"
+    }
+   ]
+  },
+  {
+   "id": "shemot",
+   "name": "שמות",
+   "order": 2,
+   "curriculum_source": "מתווה חט\"ב תשפ\"ו",
+   "units": [
+    {
+     "id": "shemot-01",
+     "n": 1,
+     "title": "השעבוד במצרים והמיילדות",
+     "ref": "א",
+     "scope": "curriculum",
+     "img": "laborers building with bricks under taskmasters"
+    },
+    {
+     "id": "shemot-02",
+     "n": 2,
+     "title": "לידת משה, הצלתו ובריחתו למדין",
+     "ref": "ב",
+     "scope": "curriculum",
+     "img": "baby in a basket among reeds on a river"
+    },
+    {
+     "id": "shemot-03",
+     "n": 3,
+     "title": "הסנה הבוער והשליחות",
+     "ref": "ג-ד",
+     "scope": "curriculum",
+     "img": "burning bush not consumed, shepherd in awe"
+    },
+    {
+     "id": "shemot-04",
+     "n": 4,
+     "title": "גזרת התבן",
+     "ref": "ה",
+     "scope": "curriculum",
+     "img": "brick makers gathering straw under pressure"
+    },
+    {
+     "id": "shemot-05",
+     "n": 5,
+     "title": "מכות מצרים",
+     "ref": "ו-יא",
+     "scope": "curriculum",
+     "img": "nile turning red, locusts, darkness over egypt"
+    },
+    {
+     "id": "shemot-06",
+     "n": 6,
+     "title": "פסח מצרים, מכת בכורות ויציאת מצרים",
+     "ref": "יב",
+     "scope": "curriculum",
+     "img": "doorposts marked with blood, families at night"
+    },
+    {
+     "id": "shemot-07",
+     "n": 7,
+     "title": "מצוות זכר ליציאת מצרים ותחילת המסע",
+     "ref": "יג",
+     "scope": "curriculum",
+     "img": "tefillin and matzah, pillar of cloud leading a crowd"
+    },
+    {
+     "id": "shemot-08",
+     "n": 8,
+     "title": "קריעת ים סוף",
+     "ref": "יד",
+     "scope": "curriculum",
+     "img": "sea split with walls of water, dry path"
+    },
+    {
+     "id": "shemot-09",
+     "n": 9,
+     "title": "שירת הים",
+     "ref": "טו:א-כא",
+     "scope": "curriculum",
+     "img": "women with timbrels singing by the shore"
+    },
+    {
+     "id": "shemot-10",
+     "n": 10,
+     "title": "מרה — הנס והמצוות",
+     "ref": "טו:כב-כז",
+     "scope": "curriculum",
+     "img": "bitter spring sweetened by a branch, palm oasis"
+    },
+    {
+     "id": "shemot-11",
+     "n": 11,
+     "title": "נס המן",
+     "ref": "טז",
+     "scope": "curriculum",
+     "img": "manna falling like dew around a camp"
+    },
+    {
+     "id": "shemot-12",
+     "n": 12,
+     "title": "מסה ומריבה ומלחמת עמלק",
+     "ref": "יז",
+     "scope": "curriculum",
+     "img": "water from a rock, leader with raised arms on a hill"
+    },
+    {
+     "id": "shemot-13",
+     "n": 13,
+     "title": "ביקור יתרו ועצתו",
+     "ref": "יח",
+     "scope": "curriculum",
+     "img": "wise elder advising, people standing in queues"
+    },
+    {
+     "id": "shemot-14",
+     "n": 14,
+     "title": "ההכנות למעמד הר סיני",
+     "ref": "יט",
+     "scope": "curriculum",
+     "img": "fenced mountain in smoke, people preparing"
+    },
+    {
+     "id": "shemot-15",
+     "n": 15,
+     "title": "עשרת הדיברות",
+     "ref": "כ",
+     "scope": "curriculum",
+     "img": "smoking mountain, lightning, two stone tablets"
+    },
+    {
+     "id": "shemot-16",
+     "n": 16,
+     "title": "פרשת משפטים",
+     "ref": "כא-כג",
+     "scope": "curriculum",
+     "img": "scales of justice, ox and pit, ancient scroll"
+    },
+    {
+     "id": "shemot-17",
+     "n": 17,
+     "title": "ציווי המשכן ובגדי הכהונה",
+     "ref": "כה-לא",
+     "scope": "curriculum",
+     "img": "golden ark with cherubim, priestly breastplate blueprint"
+    },
+    {
+     "id": "shemot-18",
+     "n": 18,
+     "title": "חטא העגל",
+     "ref": "לב",
+     "scope": "curriculum",
+     "img": "golden calf statue, broken tablets"
+    },
+    {
+     "id": "shemot-19",
+     "n": 19,
+     "title": "י\"ג מידות והלוחות השניים",
+     "ref": "לד:א-י",
+     "scope": "curriculum",
+     "img": "man sheltered in a cleft of rock, radiant light"
+    },
+    {
+     "id": "shemot-20",
+     "n": 20,
+     "title": "בניית המשכן והשראת השכינה",
+     "ref": "לה-מ",
+     "scope": "curriculum",
+     "img": "desert tabernacle with a cloud of glory"
+    }
+   ]
+  },
+  {
+   "id": "vayikra",
+   "name": "ויקרא",
+   "order": 3,
+   "curriculum_source": "מתווה חט\"ב תשפ\"ו",
+   "units": [
+    {
+     "id": "vayikra-01",
+     "n": 1,
+     "title": "קורבנות נדבה: עולה, מנחה ושלמים",
+     "ref": "א-ג, ז",
+     "scope": "curriculum",
+     "img": "stone altar with fire, grain and animal offerings"
+    },
+    {
+     "id": "vayikra-02",
+     "n": 2,
+     "title": "קורבנות חובה: חטאת ואשם",
+     "ref": "ד-ה",
+     "scope": "curriculum",
+     "img": "person bringing a lamb to the altar"
+    },
+    {
+     "id": "vayikra-03",
+     "n": 3,
+     "title": "שבעת ימי המילואים",
+     "ref": "ח",
+     "scope": "curriculum",
+     "img": "priests being consecrated at the tabernacle"
+    },
+    {
+     "id": "vayikra-04",
+     "n": 4,
+     "title": "היום השמיני והשראת השכינה",
+     "ref": "ט",
+     "scope": "curriculum",
+     "img": "fire descending on the altar, people bowing"
+    },
+    {
+     "id": "vayikra-05",
+     "n": 5,
+     "title": "חטא נדב ואביהוא",
+     "ref": "י",
+     "scope": "curriculum",
+     "img": "two censers with strange fire, solemn scene"
+    },
+    {
+     "id": "vayikra-06",
+     "n": 6,
+     "title": "מאכלות אסורים",
+     "ref": "יא",
+     "scope": "curriculum",
+     "img": "kosher animals, fish with fins and scales"
+    },
+    {
+     "id": "vayikra-07",
+     "n": 7,
+     "title": "טומאת יולדת וטהרת המצורע",
+     "ref": "יב-יד",
+     "scope": "curriculum",
+     "img": "priest examining outside the camp, two birds"
+    },
+    {
+     "id": "vayikra-08",
+     "n": 8,
+     "title": "עבודת יום הכיפורים",
+     "ref": "טז",
+     "scope": "curriculum",
+     "img": "high priest in white linen, two goats"
+    },
+    {
+     "id": "vayikra-09",
+     "n": 9,
+     "title": "קדושת המשפחה",
+     "ref": "יח",
+     "scope": "curriculum",
+     "img": "protective canopy over a family home"
+    },
+    {
+     "id": "vayikra-10",
+     "n": 10,
+     "title": "קדושים תהיו",
+     "ref": "יט",
+     "scope": "curriculum",
+     "img": "harvest corners left for the poor, honest scales"
+    },
+    {
+     "id": "vayikra-11",
+     "n": 11,
+     "title": "פרשת המועדים",
+     "ref": "כג",
+     "scope": "curriculum",
+     "img": "shofar, sukkah, matzah and first fruits calendar"
+    },
+    {
+     "id": "vayikra-12",
+     "n": 12,
+     "title": "שמיטה ויובל",
+     "ref": "כה",
+     "scope": "curriculum",
+     "img": "resting field, shofar of freedom, vineyard"
+    },
+    {
+     "id": "vayikra-13",
+     "n": 13,
+     "title": "הברכה והקללה — סיום הברית",
+     "ref": "כו",
+     "scope": "curriculum",
+     "img": "split scene of blooming land and desolate land"
+    },
+    {
+     "id": "vayikra-14",
+     "n": 14,
+     "title": "דיני הקדשות",
+     "ref": "כז",
+     "scope": "curriculum",
+     "img": "person dedicating gifts at the sanctuary"
+    }
+   ]
+  },
+  {
+   "id": "bamidbar",
+   "name": "במדבר",
+   "order": 4,
+   "curriculum_source": "תכנון שנתי יסודי כיתה ה",
+   "units": [
+    {
+     "id": "bamidbar-01",
+     "n": 1,
+     "title": "המפקד וסדר המחנות",
+     "ref": "א-ב",
+     "scope": "curriculum",
+     "img": "twelve tribal banners around a central tent"
+    },
+    {
+     "id": "bamidbar-02",
+     "n": 2,
+     "title": "הלוויים ותפקידיהם",
+     "ref": "ג-ד",
+     "scope": "curriculum",
+     "img": "levites carrying covered sacred vessels"
+    },
+    {
+     "id": "bamidbar-03",
+     "n": 3,
+     "title": "הנזיר וברכת הכהנים",
+     "ref": "ו",
+     "scope": "curriculum",
+     "img": "hands raised in priestly blessing, vine untouched"
+    },
+    {
+     "id": "bamidbar-04",
+     "n": 4,
+     "title": "חנוכת המשכן וקורבנות הנשיאים",
+     "ref": "ז",
+     "scope": "curriculum",
+     "img": "twelve princes with laden ox-carts"
+    },
+    {
+     "id": "bamidbar-05",
+     "n": 5,
+     "title": "פסח שני והמסע אחר הענן",
+     "ref": "ט-י",
+     "scope": "curriculum",
+     "img": "cloud pillar rising, silver trumpets, camp departing"
+    },
+    {
+     "id": "bamidbar-06",
+     "n": 6,
+     "title": "המתאוננים וקברות התאווה",
+     "ref": "יא",
+     "scope": "curriculum",
+     "img": "quail flocks descending on a camp"
+    },
+    {
+     "id": "bamidbar-07",
+     "n": 7,
+     "title": "מרים ואהרן מדברים במשה",
+     "ref": "יב",
+     "scope": "curriculum",
+     "img": "woman outside the camp, cloud at the tent"
+    },
+    {
+     "id": "bamidbar-08",
+     "n": 8,
+     "title": "חטא המרגלים",
+     "ref": "יג-יד",
+     "scope": "curriculum",
+     "img": "spies carrying a giant grape cluster on a pole"
+    },
+    {
+     "id": "bamidbar-09",
+     "n": 9,
+     "title": "מחלוקת קורח ועדתו",
+     "ref": "טז-יז",
+     "scope": "curriculum",
+     "img": "earth opening, blossoming almond staff"
+    },
+    {
+     "id": "bamidbar-10",
+     "n": 10,
+     "title": "פרה אדומה",
+     "ref": "יט",
+     "scope": "curriculum",
+     "img": "red heifer, purifying water sprinkled"
+    },
+    {
+     "id": "bamidbar-11",
+     "n": 11,
+     "title": "מי מריבה ומות מרים ואהרן",
+     "ref": "כ",
+     "scope": "curriculum",
+     "img": "staff striking a rock, water bursting out"
+    },
+    {
+     "id": "bamidbar-12",
+     "n": 12,
+     "title": "נחש הנחושת ומלחמות סיחון ועוג",
+     "ref": "כא",
+     "scope": "curriculum",
+     "img": "bronze serpent on a tall pole"
+    },
+    {
+     "id": "bamidbar-13",
+     "n": 13,
+     "title": "בלק ובלעם",
+     "ref": "כב-כד",
+     "scope": "curriculum",
+     "img": "prophet on a donkey, angel with a sword"
+    },
+    {
+     "id": "bamidbar-14",
+     "n": 14,
+     "title": "חטא פעור וקנאת פנחס",
+     "ref": "כה",
+     "scope": "curriculum",
+     "img": "zealous priest with a spear, plague halted"
+    },
+    {
+     "id": "bamidbar-15",
+     "n": 15,
+     "title": "בנות צלפחד ומינוי יהושע",
+     "ref": "כז",
+     "scope": "curriculum",
+     "img": "five sisters before the assembly, hands laid on a leader"
+    },
+    {
+     "id": "bamidbar-16",
+     "n": 16,
+     "title": "מלחמת מדין",
+     "ref": "לא",
+     "scope": "curriculum",
+     "img": "army returning with spoils"
+    },
+    {
+     "id": "bamidbar-17",
+     "n": 17,
+     "title": "נחלת בני גד וראובן",
+     "ref": "לב",
+     "scope": "curriculum",
+     "img": "cattle herds east of a river"
+    },
+    {
+     "id": "bamidbar-18",
+     "n": 18,
+     "title": "מסעי: הגבולות וערי המקלט",
+     "ref": "לג-לה",
+     "scope": "curriculum",
+     "img": "ancient map with boundary lines, refuge city"
+    }
+   ]
+  },
+  {
+   "id": "dvarim",
+   "name": "דברים",
+   "order": 5,
+   "curriculum_source": "תכנון שנתי יסודי כיתה ו תשפ\"ו",
+   "units": [
+    {
+     "id": "dvarim-01",
+     "n": 1,
+     "title": "נאום הפתיחה: הדיינים ומעשה המרגלים",
+     "ref": "א",
+     "scope": "curriculum",
+     "img": "elder recounting a journey, judges appointed at camp"
+    },
+    {
+     "id": "dvarim-02",
+     "n": 2,
+     "title": "המסע בעבר הירדן: סיחון ועוג",
+     "ref": "ב-ג:יא",
+     "scope": "curriculum",
+     "img": "army passing mountain paths, giant iron bed"
+    },
+    {
+     "id": "dvarim-03",
+     "n": 3,
+     "title": "בקשת משה להיכנס לארץ",
+     "ref": "ג:כג-כט",
+     "scope": "curriculum",
+     "img": "prophet pleading on a peak facing a distant land"
+    },
+    {
+     "id": "dvarim-04",
+     "n": 4,
+     "title": "לא תוסיפו ולא תגרעו — ייחוד ישראל",
+     "ref": "ד",
+     "scope": "curriculum",
+     "img": "guarded scroll, small nation under a great light"
+    },
+    {
+     "id": "dvarim-05",
+     "n": 5,
+     "title": "עשרת הדיברות בשנית",
+     "ref": "ה",
+     "scope": "curriculum",
+     "img": "two stone tablets held before an assembly"
+    },
+    {
+     "id": "dvarim-06",
+     "n": 6,
+     "title": "פרשת שמע וניסיונות השפע",
+     "ref": "ו",
+     "scope": "curriculum",
+     "img": "mezuzah scroll and shema at sunset"
+    },
+    {
+     "id": "dvarim-07",
+     "n": 7,
+     "title": "עקב: יושבי הארץ ולקחי המדבר",
+     "ref": "ז-ח",
+     "scope": "curriculum",
+     "img": "land of wheat vines and pomegranates, seven species"
+    },
+    {
+     "id": "dvarim-08",
+     "n": 8,
+     "title": "יראת ה', אהבת הגר ו'והיה אם שמוע'",
+     "ref": "י-יא",
+     "scope": "curriculum",
+     "img": "open heavens giving rain in season, welcoming a stranger"
+    },
+    {
+     "id": "dvarim-09",
+     "n": 9,
+     "title": "המקום אשר יבחר ה' ונביא השקר",
+     "ref": "יב-יג",
+     "scope": "curriculum",
+     "img": "chosen mountain sanctuary above scattered altars"
+    },
+    {
+     "id": "dvarim-10",
+     "n": 10,
+     "title": "עם קדוש: מאכלות, מעשרות ושמיטה",
+     "ref": "יד-טז:יז",
+     "scope": "curriculum",
+     "img": "kosher animals, tithe baskets, festival pilgrimage"
+    },
+    {
+     "id": "dvarim-11",
+     "n": 11,
+     "title": "מצוות ההנהגה: שופטים, מלך ונביא",
+     "ref": "טז:יח-יח",
+     "scope": "curriculum",
+     "img": "city gate court, king writing a scroll"
+    },
+    {
+     "id": "dvarim-12",
+     "n": 12,
+     "title": "מצוות המלחמה ועגלה ערופה",
+     "ref": "יט-כא:ט",
+     "scope": "curriculum",
+     "img": "priest addressing soldiers, heifer by a stream"
+    },
+    {
+     "id": "dvarim-13",
+     "n": 13,
+     "title": "כי תצא: מצוות שבין אדם לחברו",
+     "ref": "כא:י-כה",
+     "scope": "curriculum",
+     "img": "returning a lost lamb, mother bird released from a nest"
+    },
+    {
+     "id": "dvarim-14",
+     "n": 14,
+     "title": "ביכורים, הברכה והקללה והתוכחה",
+     "ref": "כו-כח",
+     "scope": "curriculum",
+     "img": "basket of first fruits, two facing mountains"
+    },
+    {
+     "id": "dvarim-15",
+     "n": 15,
+     "title": "נצבים-וילך: הברית, התשובה והקהל",
+     "ref": "כט-לא",
+     "scope": "curriculum",
+     "img": "whole nation standing in covenant, assembly with a scroll"
+    },
+    {
+     "id": "dvarim-16",
+     "n": 16,
+     "title": "שירת האזינו",
+     "ref": "לב",
+     "scope": "curriculum",
+     "img": "eagle over its nest, poetic sky"
+    },
+    {
+     "id": "dvarim-17",
+     "n": 17,
+     "title": "ברכת משה ופטירתו בהר נבו",
+     "ref": "לג-לד",
+     "scope": "curriculum",
+     "img": "lone figure on a mountaintop viewing the promised land"
+    }
+   ]
+  },
+  {
+   "id": "yehoshua",
+   "name": "יהושע",
+   "order": 6,
+   "curriculum_source": "מתווה חט\"ב תשפ\"ו",
+   "units": [
+    {
+     "id": "yehoshua-01",
+     "n": 1,
+     "title": "מינוי יהושע — \"חזק ואמץ\"",
+     "ref": "א",
+     "scope": "curriculum",
+     "img": "new leader receiving command, scroll of law"
+    },
+    {
+     "id": "yehoshua-02",
+     "n": 2,
+     "title": "רחב והמרגלים ביריחו",
+     "ref": "ב",
+     "scope": "curriculum",
+     "img": "scarlet cord from a window in a city wall"
+    },
+    {
+     "id": "yehoshua-03",
+     "n": 3,
+     "title": "חציית הירדן",
+     "ref": "ג-ד",
+     "scope": "curriculum",
+     "img": "river standing in a heap, twelve stones"
+    },
+    {
+     "id": "yehoshua-04",
+     "n": 4,
+     "title": "גלגל: המילה, הפסח והפסקת המן",
+     "ref": "ה",
+     "scope": "curriculum",
+     "img": "camp at gilgal, first passover in the land"
+    },
+    {
+     "id": "yehoshua-05",
+     "n": 5,
+     "title": "כיבוש יריחו",
+     "ref": "ו",
+     "scope": "curriculum",
+     "img": "shofar blowers circling walls, walls falling"
+    },
+    {
+     "id": "yehoshua-06",
+     "n": 6,
+     "title": "חטא עכן ומפלת העי",
+     "ref": "ז",
+     "scope": "curriculum",
+     "img": "hidden treasure under a tent, defeated army"
+    },
+    {
+     "id": "yehoshua-07",
+     "n": 7,
+     "title": "מלחמת העי השנייה",
+     "ref": "ח",
+     "scope": "curriculum",
+     "img": "ambush behind a city, smoke rising"
+    },
+    {
+     "id": "yehoshua-08",
+     "n": 8,
+     "title": "ערמת הגבעונים",
+     "ref": "ט",
+     "scope": "curriculum",
+     "img": "travelers with worn sandals and moldy bread"
+    },
+    {
+     "id": "yehoshua-09",
+     "n": 9,
+     "title": "מלחמת מלכי הדרום — שמש בגבעון דום",
+     "ref": "י",
+     "scope": "curriculum",
+     "img": "sun standing still over a battlefield, hailstones"
+    },
+    {
+     "id": "yehoshua-10",
+     "n": 10,
+     "title": "מלחמת מלכי הצפון",
+     "ref": "יא",
+     "scope": "curriculum",
+     "img": "chariots and horses by the waters of merom"
+    },
+    {
+     "id": "yehoshua-11",
+     "n": 11,
+     "title": "חלוקת הארץ והמשכן בשילה",
+     "ref": "יג, יח:א",
+     "scope": "curriculum",
+     "img": "casting lots over a land map, tent shrine"
+    },
+    {
+     "id": "yehoshua-12",
+     "n": 12,
+     "title": "נחלות מיוחדות: כלב, בנות צלפחד, ערי מקלט ולויים",
+     "ref": "יד-טו, יז, כ-כא",
+     "scope": "curriculum",
+     "img": "elderly warrior claiming hill country"
+    },
+    {
+     "id": "yehoshua-13",
+     "n": 13,
+     "title": "נאום הפרידה — \"בחרו לכם היום\"",
+     "ref": "כד",
+     "scope": "curriculum",
+     "img": "assembly at shechem, great stone witness"
+    }
+   ]
+  },
+  {
+   "id": "shoftim",
+   "name": "שופטים",
+   "order": 7,
+   "curriculum_source": "מתווה חט\"ב תשפ\"ו",
+   "units": [
+    {
+     "id": "shoftim-01",
+     "n": 1,
+     "title": "הכיבושים אחרי מות יהושע",
+     "ref": "א",
+     "scope": "curriculum",
+     "img": "tribal warriors ascending to hill country"
+    },
+    {
+     "id": "shoftim-02",
+     "n": 2,
+     "title": "המעגל החוזר של ספר שופטים",
+     "ref": "ב:ז-כג",
+     "scope": "curriculum",
+     "img": "rising and falling cycle, generations turning"
+    },
+    {
+     "id": "shoftim-03",
+     "n": 3,
+     "title": "דבורה וברק",
+     "ref": "ד",
+     "scope": "curriculum",
+     "img": "prophetess under a palm tree, tent peg"
+    },
+    {
+     "id": "shoftim-04",
+     "n": 4,
+     "title": "שירת דבורה",
+     "ref": "ה",
+     "scope": "curriculum",
+     "img": "victory song under fighting stars"
+    },
+    {
+     "id": "shoftim-05",
+     "n": 5,
+     "title": "גדעון: ההתגלות והריסת מזבח הבעל",
+     "ref": "ו",
+     "scope": "curriculum",
+     "img": "angel under an oak, fleece wet with dew"
+    },
+    {
+     "id": "shoftim-06",
+     "n": 6,
+     "title": "גדעון: שלוש מאות הלוחמים",
+     "ref": "ז",
+     "scope": "curriculum",
+     "img": "soldiers lapping water, torches hidden in jars"
+    },
+    {
+     "id": "shoftim-07",
+     "n": 7,
+     "title": "גדעון: דחיית המלוכה",
+     "ref": "ח",
+     "scope": "curriculum",
+     "img": "leader refusing a crown"
+    },
+    {
+     "id": "shoftim-08",
+     "n": 8,
+     "title": "אבימלך ומשל יותם",
+     "ref": "ט",
+     "scope": "curriculum",
+     "img": "bramble and trees fable, tower in flames"
+    },
+    {
+     "id": "shoftim-09",
+     "n": 9,
+     "title": "יפתח ובתו",
+     "ref": "יא-יב",
+     "scope": "curriculum",
+     "img": "warrior vowing at a doorway, daughter with timbrels"
+    },
+    {
+     "id": "shoftim-10",
+     "n": 10,
+     "title": "שמשון: הבשורה והלידה",
+     "ref": "יג",
+     "scope": "curriculum",
+     "img": "angel ascending in an altar flame"
+    },
+    {
+     "id": "shoftim-11",
+     "n": 11,
+     "title": "שמשון: החתונה והחידה",
+     "ref": "יד",
+     "scope": "curriculum",
+     "img": "lion carcass with honeycomb and bees"
+    },
+    {
+     "id": "shoftim-12",
+     "n": 12,
+     "title": "שמשון ודלילה והפלת הבית",
+     "ref": "טז",
+     "scope": "curriculum",
+     "img": "strong man pushing two pillars"
+    },
+    {
+     "id": "shoftim-13",
+     "n": 13,
+     "title": "פסל מיכה ומקדש דן",
+     "ref": "יז-יח",
+     "scope": "curriculum",
+     "img": "household idol, migrating tribe"
+    },
+    {
+     "id": "shoftim-14",
+     "n": 14,
+     "title": "פילגש בגבעה ומלחמת בנימין",
+     "ref": "יט-כא",
+     "scope": "curriculum",
+     "img": "night at a city square, tribes assembled"
+    }
+   ]
+  },
+  {
+   "id": "shmuel-a",
+   "name": "שמואל א",
+   "order": 8,
+   "curriculum_source": "מתווה חט\"ב תשפ\"ו",
+   "units": [
+    {
+     "id": "shmuel-a-01",
+     "n": 1,
+     "title": "תפילת חנה ולידת שמואל",
+     "ref": "א-ב:י",
+     "scope": "curriculum",
+     "img": "woman praying silently at the sanctuary"
+    },
+    {
+     "id": "shmuel-a-02",
+     "n": 2,
+     "title": "חטאי בני עלי וההתגלות לשמואל",
+     "ref": "ב:יא-ג",
+     "scope": "curriculum",
+     "img": "boy hearing a voice at night by the ark"
+    },
+    {
+     "id": "shmuel-a-03",
+     "n": 3,
+     "title": "גלות ארון ה' ומות עלי",
+     "ref": "ד-ו",
+     "scope": "curriculum",
+     "img": "captured ark, fallen idol, cart pulled by cows"
+    },
+    {
+     "id": "shmuel-a-04",
+     "n": 4,
+     "title": "שמואל שופט — התוכחה במצפה",
+     "ref": "ז",
+     "scope": "curriculum",
+     "img": "prophet judging the people, stone of help"
+    },
+    {
+     "id": "shmuel-a-05",
+     "n": 5,
+     "title": "בקשת המלך ומשפט המלך",
+     "ref": "ח",
+     "scope": "curriculum",
+     "img": "elders demanding a king, warning scroll"
+    },
+    {
+     "id": "shmuel-a-06",
+     "n": 6,
+     "title": "משיחת שאול והמלכתו",
+     "ref": "ט-י",
+     "scope": "curriculum",
+     "img": "oil flask poured over a tall young man"
+    },
+    {
+     "id": "shmuel-a-07",
+     "n": 7,
+     "title": "נאום התוכחה של שמואל",
+     "ref": "יב",
+     "scope": "curriculum",
+     "img": "old prophet before the nation, thunder and rain"
+    },
+    {
+     "id": "shmuel-a-08",
+     "n": 8,
+     "title": "מלחמת עמלק וקריעת המלוכה",
+     "ref": "טו",
+     "scope": "curriculum",
+     "img": "torn robe corner, bleating sheep"
+    },
+    {
+     "id": "shmuel-a-09",
+     "n": 9,
+     "title": "משיחת דוד",
+     "ref": "טז",
+     "scope": "curriculum",
+     "img": "youngest shepherd son anointed among brothers"
+    },
+    {
+     "id": "shmuel-a-10",
+     "n": 10,
+     "title": "דוד וגלית",
+     "ref": "יז",
+     "scope": "curriculum",
+     "img": "shepherd with a sling facing a giant warrior"
+    },
+    {
+     "id": "shmuel-a-11",
+     "n": 11,
+     "title": "דוד ויהונתן; קנאת שאול",
+     "ref": "יח-יט",
+     "scope": "curriculum",
+     "img": "two friends by an arrow field, spear thrown"
+    },
+    {
+     "id": "shmuel-a-12",
+     "n": 12,
+     "title": "דוד בנוב ובגת",
+     "ref": "כא-כב",
+     "scope": "curriculum",
+     "img": "priest giving showbread and a sword"
+    },
+    {
+     "id": "shmuel-a-13",
+     "n": 13,
+     "title": "המפגש במערה בעין גדי",
+     "ref": "כד",
+     "scope": "curriculum",
+     "img": "cut robe corner in a desert cave"
+    },
+    {
+     "id": "shmuel-a-14",
+     "n": 14,
+     "title": "אביגיל ונבל הכרמלי",
+     "ref": "כה",
+     "scope": "curriculum",
+     "img": "wise woman with donkeys bearing gifts"
+    },
+    {
+     "id": "shmuel-a-15",
+     "n": 15,
+     "title": "דוד חס על שאול; הבריחה לצקלג",
+     "ref": "כו-כז",
+     "scope": "curriculum",
+     "img": "spear and water jug taken from a sleeping camp"
+    },
+    {
+     "id": "shmuel-a-16",
+     "n": 16,
+     "title": "שאול ובעלת האוב",
+     "ref": "כח",
+     "scope": "curriculum",
+     "img": "night visit to a seer, robed figure rising"
+    },
+    {
+     "id": "shmuel-a-17",
+     "n": 17,
+     "title": "צקלג: החזרת השבי",
+     "ref": "כט-ל",
+     "scope": "curriculum",
+     "img": "burnt town, pursuit and rescue at dawn"
+    },
+    {
+     "id": "shmuel-a-18",
+     "n": 18,
+     "title": "מות שאול בהר הגלבוע",
+     "ref": "לא",
+     "scope": "curriculum",
+     "img": "fallen king on a mountain battlefield at dusk"
+    }
+   ]
+  },
+  {
+   "id": "shmuel-b",
+   "name": "שמואל ב",
+   "order": 9,
+   "curriculum_source": "מתווה חט\"ב תשפ\"ו",
+   "units": [
+    {
+     "id": "shmuel-b-01",
+     "n": 1,
+     "title": "הבשורה על מות שאול וקינת דוד",
+     "ref": "א",
+     "scope": "curriculum",
+     "img": "messenger with a crown, mourning warrior"
+    },
+    {
+     "id": "shmuel-b-02",
+     "n": 2,
+     "title": "מלחמת בית שאול ובית דוד",
+     "ref": "ב-ד",
+     "scope": "curriculum",
+     "img": "duel by the pool of gibeon, two rival camps"
+    },
+    {
+     "id": "shmuel-b-03",
+     "n": 3,
+     "title": "המלכת דוד וכיבוש ירושלים",
+     "ref": "ה",
+     "scope": "curriculum",
+     "img": "king crowned at hebron, ancient citadel"
+    },
+    {
+     "id": "shmuel-b-04",
+     "n": 4,
+     "title": "העלאת הארון לירושלים",
+     "ref": "ו",
+     "scope": "curriculum",
+     "img": "king dancing before an ark procession"
+    },
+    {
+     "id": "shmuel-b-05",
+     "n": 5,
+     "title": "הבטחת בית דוד — נבואת נתן",
+     "ref": "ז",
+     "scope": "curriculum",
+     "img": "prophet speaking to a king, eternal house vision"
+    },
+    {
+     "id": "shmuel-b-06",
+     "n": 6,
+     "title": "כיבושי דוד והחסד עם מפיבושת",
+     "ref": "ח-י",
+     "scope": "curriculum",
+     "img": "expanding kingdom map, prince at the royal table"
+    },
+    {
+     "id": "shmuel-b-07",
+     "n": 7,
+     "title": "דוד ובת שבע",
+     "ref": "יא",
+     "scope": "curriculum",
+     "img": "palace rooftop at evening, sealed letter"
+    },
+    {
+     "id": "shmuel-b-08",
+     "n": 8,
+     "title": "משל כבשת הרש ותשובת דוד",
+     "ref": "יב",
+     "scope": "curriculum",
+     "img": "poor man with a single lamb, king weeping"
+    },
+    {
+     "id": "shmuel-b-09",
+     "n": 9,
+     "title": "אמנון ותמר; שיבת אבשלום",
+     "ref": "יג-יד",
+     "scope": "curriculum",
+     "img": "torn ornate robe, wise woman of tekoa"
+    },
+    {
+     "id": "shmuel-b-10",
+     "n": 10,
+     "title": "מרד אבשלום ובריחת דוד",
+     "ref": "טו-יז",
+     "scope": "curriculum",
+     "img": "prince at a city gate, king crossing a brook barefoot"
+    },
+    {
+     "id": "shmuel-b-11",
+     "n": 11,
+     "title": "מות אבשלום ואבל דוד",
+     "ref": "יח-יט",
+     "scope": "curriculum",
+     "img": "long-haired rider caught in an oak tree"
+    },
+    {
+     "id": "shmuel-b-12",
+     "n": 12,
+     "title": "מרד שבע בן בכרי",
+     "ref": "כ",
+     "scope": "curriculum",
+     "img": "trumpet call, wise woman on a city wall"
+    },
+    {
+     "id": "shmuel-b-13",
+     "n": 13,
+     "title": "הרעב, הגבעונים ורצפה בת איה",
+     "ref": "כא",
+     "scope": "curriculum",
+     "img": "woman keeping watch on a rock, sackcloth"
+    },
+    {
+     "id": "shmuel-b-14",
+     "n": 14,
+     "title": "המזבח בגורן ארוונה",
+     "ref": "כד",
+     "scope": "curriculum",
+     "img": "threshing floor altar, plague halted"
+    }
+   ]
+  },
+  {
+   "id": "melachim-a",
+   "name": "מלכים א",
+   "order": 10,
+   "curriculum_source": "תוכנית בקיאות תשפ\"ה",
+   "units": [
+    {
+     "id": "melachim-a-01",
+     "n": 1,
+     "title": "המלכת שלמה וצוואת דוד",
+     "ref": "א:לב-מ, ב",
+     "scope": "curriculum",
+     "img": "young king anointed at a spring, riding a mule"
+    },
+    {
+     "id": "melachim-a-02",
+     "n": 2,
+     "title": "חלום שלמה ומשפט שלמה",
+     "ref": "ג",
+     "scope": "curriculum",
+     "img": "royal dream at night, two women and a judgment"
+    },
+    {
+     "id": "melachim-a-03",
+     "n": 3,
+     "title": "חכמת שלמה וממלכתו",
+     "ref": "ד-ה",
+     "scope": "curriculum",
+     "img": "wise king teaching, abundance under vine and fig"
+    },
+    {
+     "id": "melachim-a-04",
+     "n": 4,
+     "title": "בניית בית המקדש וחנוכתו",
+     "ref": "ו-ח",
+     "scope": "curriculum",
+     "img": "golden temple on a mount, cloud filling the sanctuary"
+    },
+    {
+     "id": "melachim-a-05",
+     "n": 5,
+     "title": "מלכת שבא ועושר שלמה",
+     "ref": "ט-י",
+     "scope": "curriculum",
+     "img": "queen arriving with camels of spices and gold"
+    },
+    {
+     "id": "melachim-a-06",
+     "n": 6,
+     "title": "נשות שלמה וחטאו",
+     "ref": "יא:א-יד",
+     "scope": "curriculum",
+     "img": "aging king turning toward foreign altars"
+    },
+    {
+     "id": "melachim-a-07",
+     "n": 7,
+     "title": "אחיה השילוני ומרד ירבעם",
+     "ref": "יא:כו-מג",
+     "scope": "curriculum",
+     "img": "prophet tearing a cloak into twelve pieces"
+    },
+    {
+     "id": "melachim-a-08",
+     "n": 8,
+     "title": "פילוג הממלכה ועגלי הזהב",
+     "ref": "יב",
+     "scope": "curriculum",
+     "img": "kingdom split in two, two golden calves"
+    },
+    {
+     "id": "melachim-a-09",
+     "n": 9,
+     "title": "מלכי הפילוג: רחבעם עד עמרי",
+     "ref": "יד-טז:כח",
+     "scope": "curriculum",
+     "img": "succession of thrones in divided kingdoms"
+    },
+    {
+     "id": "melachim-a-10",
+     "n": 10,
+     "title": "אליהו והבצורת; האלמנה מצרפת",
+     "ref": "טז:כט-לד, יז",
+     "scope": "curriculum",
+     "img": "ravens feeding a prophet by a brook, flour jar"
+    },
+    {
+     "id": "melachim-a-11",
+     "n": 11,
+     "title": "מעמד הר הכרמל",
+     "ref": "יח",
+     "scope": "curriculum",
+     "img": "fire from heaven on a drenched altar"
+    },
+    {
+     "id": "melachim-a-12",
+     "n": 12,
+     "title": "אליהו בהר חורב — קול דממה דקה",
+     "ref": "יט",
+     "scope": "curriculum",
+     "img": "prophet at a cave mouth, gentle stillness"
+    },
+    {
+     "id": "melachim-a-13",
+     "n": 13,
+     "title": "כרם נבות",
+     "ref": "כא",
+     "scope": "curriculum",
+     "img": "vineyard, unjust trial, prophet confronting a king"
+    }
+   ]
+  },
+  {
+   "id": "melachim-b",
+   "name": "מלכים ב",
+   "order": 11,
+   "curriculum_source": "תוכנית בקיאות תשפ\"ה",
+   "units": [
+    {
+     "id": "melachim-b-01",
+     "n": 1,
+     "title": "עליית אליהו בסערה",
+     "ref": "ב:א-טו",
+     "scope": "curriculum",
+     "img": "fiery chariot and horses ascending in a whirlwind"
+    },
+    {
+     "id": "melachim-b-02",
+     "n": 2,
+     "title": "מהפכת יהוא",
+     "ref": "ח:טז-כט, ט-י",
+     "scope": "curriculum",
+     "img": "furious chariot driver, dynasty overthrown"
+    },
+    {
+     "id": "melachim-b-03",
+     "n": 3,
+     "title": "ימי ירבעם השני",
+     "ref": "יד-טו:יב",
+     "scope": "curriculum",
+     "img": "prosperous northern kingdom, restored borders"
+    },
+    {
+     "id": "melachim-b-04",
+     "n": 4,
+     "title": "אחז בצל האימפריה האשורית",
+     "ref": "טו:יג-לח, טז",
+     "scope": "curriculum",
+     "img": "vassal king before an empire, copied altar"
+    },
+    {
+     "id": "melachim-b-05",
+     "n": 5,
+     "title": "חורבן שומרון וגלות ישראל",
+     "ref": "יז",
+     "scope": "curriculum",
+     "img": "exiles marching from a fallen city"
+    },
+    {
+     "id": "melachim-b-06",
+     "n": 6,
+     "title": "חזקיהו ומסע סנחריב",
+     "ref": "יח-כ",
+     "scope": "curriculum",
+     "img": "besieged jerusalem saved overnight, water tunnel"
+    },
+    {
+     "id": "melachim-b-07",
+     "n": 7,
+     "title": "מנשה — הרעה בעיני ה'",
+     "ref": "כא",
+     "scope": "curriculum",
+     "img": "idols within temple courts, dark reign"
+    },
+    {
+     "id": "melachim-b-08",
+     "n": 8,
+     "title": "יאשיהו ומציאת ספר התורה",
+     "ref": "כב-כג",
+     "scope": "curriculum",
+     "img": "found scroll read aloud, altars smashed"
+    },
+    {
+     "id": "melachim-b-09",
+     "n": 9,
+     "title": "חורבן ירושלים והמקדש",
+     "ref": "כד-כה",
+     "scope": "curriculum",
+     "img": "burning temple, exile to babylon"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(npm install *)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/drorjacob/.nvm/versions/**)",
+      "Bash(which brew *)",
+      "Bash(curl -fsSL https://nodejs.org/dist/latest-v22.x/SHASUMS256.txt)",
+      "Bash(mkdir -p ~/.local)",
+      "Read(//Users/drorjacob/**)",
+      "Bash(curl -fsSL -o node.tar.gz https://nodejs.org/dist/latest-v22.x/node-v22.23.1-darwin-arm64.tar.gz)",
+      "Bash(shasum -a 256 -c -)",
+      "Bash(tar -xzf node.tar.gz)",
+      "Bash(~/.local/node/bin/node --version)",
+      "Bash(~/.local/node/bin/npm --version)",
+      "Bash(git init *)",
+      "Bash(git check-ignore *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'משחק ציר זמן בתנ״ך — גרסה ראשונה מלאה *)"
+    ]
+  }
+}
