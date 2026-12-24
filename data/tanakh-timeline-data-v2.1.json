@@ -207,7 +207,7 @@
      "id": "bereshit-23",
      "n": 23,
      "title": "לידת השבטים",
-     "ref": "כט:לא-ל",
+     "ref": "כט:לא-ל:כד",
      "scope": "curriculum",
      "img": "mothers with many children among tents"
     },
@@ -334,7 +334,7 @@
     {
      "id": "bereshit-39",
      "n": 39,
-     "title": "פטירת יעקב ומות יוסף",
+     "title": "קבורת יעקב ומות יוסף",
      "ref": "נ",
      "scope": "curriculum",
      "img": "funeral procession returning to canaan"
@@ -519,7 +519,7 @@
      "id": "vayikra-01",
      "n": 1,
      "title": "קורבנות נדבה: עולה, מנחה ושלמים",
-     "ref": "א-ג, ז",
+     "ref": "א-ג",
      "scope": "curriculum",
      "img": "stone altar with fire, grain and animal offerings"
     },
@@ -1014,8 +1014,8 @@
     {
      "id": "yehoshua-11",
      "n": 11,
-     "title": "חלוקת הארץ והמשכן בשילה",
-     "ref": "יג, יח:א",
+     "title": "חלוקת הארץ",
+     "ref": "יג",
      "scope": "curriculum",
      "img": "casting lots over a land map, tent shrine"
     },
@@ -1055,7 +1055,7 @@
      "id": "shoftim-02",
      "n": 2,
      "title": "המעגל החוזר של ספר שופטים",
-     "ref": "ב:ז-כג",
+     "ref": "ב:ו-כג",
      "scope": "curriculum",
      "img": "rising and falling cycle, generations turning"
     },
@@ -1479,7 +1479,7 @@
      "id": "melachim-a-06",
      "n": 6,
      "title": "נשות שלמה וחטאו",
-     "ref": "יא:א-יד",
+     "ref": "יא:א-יג",
      "scope": "curriculum",
      "img": "aging king turning toward foreign altars"
     },
@@ -1567,7 +1567,7 @@
      "id": "melachim-b-03",
      "n": 3,
      "title": "ימי ירבעם השני",
-     "ref": "יד-טו:יב",
+     "ref": "יד:כג-טו:יב",
      "scope": "curriculum",
      "img": "prosperous northern kingdom, restored borders"
     },
